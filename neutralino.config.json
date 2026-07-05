@@ -75,6 +75,16 @@
       ]
     }
   },
+  "buildScript": {
+    "mac": {
+      "architecture": ["x64", "arm64", "universal"],
+      "minimumOS": "10.13.0",
+      "appName": "kickimgr",
+      "appBundleName": "kickimgr",
+      "appIdentifier": "io.github.karino2.kickimgr",
+      "appIcon":  "resources/icons/icon.icns"
+    }
+  },
   "cli": {
     "binaryName": "kickimgr",
     "resourcesPath": "/resources/",

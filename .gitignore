@@ -13,3 +13,5 @@ neutralino.js
 *.log
 .DS_Store
 .tmp
+build-scripts
+_app_scaffolds
