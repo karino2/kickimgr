@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>Kick MdImgr</title>
+    <link rel="stylesheet" href="/bulma.css">
+  </head>
+<body class="body">
+  <div class="box">
+    <div class="select">
+      <select id="select-type">
+        <option>RandomThoughts</option>
+        <option>ブログ</option>
+      </select>
+    </div>
+    <div class="field">
+      <label class="label">シンボル（ローマ字）</label>
+      <div class="control">
+        <input class="input" type="text" 
+          autocapitalize="off"
+          autocorrect="off"
+          spellcheck="false"
+          id="input-symbol" placeholder="e.g. soreppoku" />
+      </div>
+    </div>
+    <button class="button is-primary" id="button-launch">Launch</button>
+  </div>
+  <script src="/js/neutralino.js"></script>
+  <script src="/js/user_path.js"></script>
+  <script src="/js/main.js"></script>
+  </body>
+</html>
