@@ -59,4 +59,4 @@ function onWindowClose() {
 Neutralino.init();
 Neutralino.events.on("windowClose", onWindowClose);
 
-document.getElementById('button-launch').addEventListener('click', LaunchMdImgr);
+document.getElementById('button-launch').addEventListener('mousedown', LaunchMdImgr);
